@@ -63,7 +63,7 @@ export default function App() {
             <span className="header-badge">
               <Zap size={11} /> Real-time Engine
             </span>
-            <span className="header-badge header-badge--purple">
+            <span className="header-badge header-badge--peach">
               v1.0 · Hackathon Demo
             </span>
           </div>
